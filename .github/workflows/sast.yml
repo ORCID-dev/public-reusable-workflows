@@ -32,7 +32,7 @@ jobs:
     timeout-minutes: ${{ inputs.timeout-minutes }}
     env:
       # renovate: datasource=pypi depName=semgrep
-      SEMGREP_VERSION: 1.186.0
+      SEMGREP_VERSION: 1.187.0
       # renovate: datasource=maven depName=org.apache.maven.plugins:maven-dependency-plugin
       DEPENDENCY_PLUGIN_VERSION: 3.11.0
       # Central answers 429 to shared runner IPs. Resolver waits 5 s x n between retries, so the default 3 give up after 30 s.
