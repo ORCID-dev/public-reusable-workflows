@@ -85,9 +85,9 @@ jobs:
       # Central answers 429 to shared runner IPs. Resolver waits 5 s x n between retries, so the default 3 give up after 30 s.
       MAVEN_OPTS: -Daether.transport.http.retryHandler.count=10
       # renovate: datasource=npm depName=pnpm
-      PNPM_VERSION: 12.21.0
+      PNPM_VERSION: 12.27.0
     steps:
-      - uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: audit
 
@@ -103,7 +103,7 @@ jobs:
           java-version: ${{ inputs.java-version }}
 
       - if: inputs.node-version != '' || inputs.node-version-file != ''
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ inputs.node-version }}
           node-version-file: ${{ inputs.node-version-file }}
